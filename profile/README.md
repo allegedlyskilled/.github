@@ -1,12 +1,14 @@
-## Hi there 👋
+Plugins and skills for Claude Code.
 
-<!--
+```
+/plugin marketplace add allegedlyskilled/marketplace
+/plugin install <name>@allegedlyskilled
+```
 
-**Here are some ideas to get you started:**
+| Plugin | What it does |
+|---|---|
+| [gitsight](https://github.com/allegedlyskilled/gitsight) | `/git` pane with repos, changes, diff and graph, plus a branch band above the prompt |
+| [seo-ultra](https://github.com/allegedlyskilled/seo-ultra) | Writes search decisions to SEO.md, then checks the HTML as actually served |
+| [human-style](https://github.com/allegedlyskilled/human-style) | Makes agent-written commits, PRs, code and docs read like the repo owner's own work |
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Everything here is GPL-3.0.
