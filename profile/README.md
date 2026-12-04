@@ -12,14 +12,16 @@
 
 ---
 
-### Install
+### Start with gitsight
 
-Add the marketplace once, then install what you want:
+**Git source control inside Claude Code.** A `/git` pane with repos, changes, diff and graph, plus a band above the prompt showing the current branch.
 
 ```
 /plugin marketplace add allegedlyskilled/marketplace
-/plugin install seo-ultra@allegedlyskilled
+/plugin install gitsight@allegedlyskilled
 ```
+
+[See gitsight →](https://github.com/allegedlyskilled/gitsight)
 
 ---
 
@@ -34,12 +36,6 @@ Add the marketplace once, then install what you want:
 **Makes agent-written work read like yours.** It copies the repo's own commit and PR history, drops tool attribution and template PR bodies, and cuts narrating comments. Where a project requires AI disclosure, it follows the project's policy.
 
 `/plugin install human-style@allegedlyskilled`
-
-### [gitsight](https://github.com/allegedlyskilled/gitsight)
-
-**Git source control inside Claude Code.** A `/git` pane with repos, changes, diff and graph, plus a band above the prompt showing the current branch.
-
-`/plugin install gitsight@allegedlyskilled`
 
 ---
 
