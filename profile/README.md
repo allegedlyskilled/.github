@@ -14,7 +14,7 @@
 
 ### Start with gitsight
 
-**Git source control inside Claude Code.** A `/git` pane with repos, changes, diff and graph, plus a band above the prompt showing the current branch.
+**Git inside Claude Code.** A `/git` pane for changes, history, branches and pull requests, and a band above the prompt with the current branch. You set what Claude may do in each repo (commit, push, force push, rewrite history), and it saves the working tree before every prompt, so you can review what Claude changed and roll it back.
 
 ```
 /plugin marketplace add allegedlyskilled/marketplace
