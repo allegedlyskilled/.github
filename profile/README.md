@@ -25,6 +25,12 @@
 
 ---
 
+### [threads](https://github.com/allegedlyskilled/threads)
+
+**Keeps the main chat free.** Each piece of work goes to a background thread, so you can ask for the next thing while the last one runs. A `/threads` pane shows what is working, idle and resolved, and you can open a thread and steer it. The main chat can't edit files itself while it's on; `/threads off` turns that off.
+
+`/plugin install threads@allegedlyskilled`
+
 ### [seo-ultra](https://github.com/allegedlyskilled/seo-ultra)
 
 **Makes what you build findable.** It writes the search decisions into `SEO.md` before touching titles or schema, then checks the HTML as it's actually served. It catches what agents miss by reading only the source: a staging `noindex` that shipped, canonicals on the wrong host, a single-page app whose served HTML is empty. It refuses to invent reviews or ranking promises.
