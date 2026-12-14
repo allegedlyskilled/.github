@@ -37,6 +37,12 @@
 
 `/plugin install human-style@allegedlyskilled`
 
+### [changelog](https://github.com/allegedlyskilled/changelog)
+
+**Keeps the changelog current without being asked.** After a change a user would notice, it writes the entry where the repo records changes: the changelog file, a changesets or towncrier fragment, or the commit subject a release tool reads. On a feature branch with an outdated changelog, it compares the file with the tags and fills in the releases it missed.
+
+`/plugin install changelog@allegedlyskilled`
+
 ---
 
 <sub>Each skill ships with evals in the <code>claude plugin eval</code> layout, so you can check it does what it says before you trust it.</sub>
