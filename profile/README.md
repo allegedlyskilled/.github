@@ -51,7 +51,7 @@
 
 ### [research](https://github.com/allegedlyskilled/research)
 
-**A wiki of AI research anyone can add to.** The [wiki](https://github.com/allegedlyskilled/research/wiki) keeps topic pages and the reports behind them, and every report says which tool and model produced it and whether its sources were checked. The skill turns research into a report page, checks its sources and asks before pushing.
+**A wiki of AI research anyone can add to.** The [wiki](https://github.com/allegedlyskilled/research/wiki) keeps topic pages and the reports behind them, and every report says which tool and model produced it and whether its sources were checked. Pages live in the repo and reach the wiki through pull requests. The skill turns research into a report page, checks its sources and opens the pull request, and a hook and a CI check catch broken pages before they merge.
 
 `/plugin install research@allegedlyskilled`
 
