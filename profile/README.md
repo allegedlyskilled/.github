@@ -49,6 +49,12 @@
 
 `/plugin install changelog@allegedlyskilled`
 
+### [research](https://github.com/allegedlyskilled/research)
+
+**A wiki of AI research anyone can add to.** The [wiki](https://github.com/allegedlyskilled/research/wiki) keeps topic pages and the reports behind them, and every report says which tool and model produced it and whether its sources were checked. The skill turns research into a report page, checks its sources and asks before pushing.
+
+`/plugin install research@allegedlyskilled`
+
 ---
 
 <sub>Each skill ships with evals in the <code>claude plugin eval</code> layout, so you can check it does what it says before you trust it.</sub>
