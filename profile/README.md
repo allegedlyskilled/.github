@@ -55,6 +55,12 @@
 
 `/plugin install research@allegedlyskilled`
 
+### [workspaces](https://github.com/allegedlyskilled/workspaces)
+
+**Keeps related repos together.** `ws` is a command-line tool that groups the git repos you work on together into a workspace: one folder with the clones, their env files, run logs and a `.code-workspace` file for VS Code-family editors. Coding agents get sandboxes, a scratch folder, temp folders that clean themselves up, background runs, and `ws context`, which prints the workspace's repos, running services and its `AGENTS.md` for an agent started inside one of the repos.
+
+`go install github.com/allegedlyskilled/workspaces/cmd/ws@latest`
+
 ---
 
 <sub>Each skill ships with evals in the <code>claude plugin eval</code> layout, so you can check it does what it says before you trust it.</sub>
