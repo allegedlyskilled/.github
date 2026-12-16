@@ -45,7 +45,7 @@
 
 ### [changelog](https://github.com/allegedlyskilled/changelog)
 
-**Keeps the changelog current without being asked.** After a change a user would notice, it writes the entry where the repo records changes: the changelog file, a changesets or towncrier fragment, or the commit subject a release tool reads. On a feature branch with an outdated changelog, it compares the file with the tags and fills in the releases it missed.
+**Keeps the changelog current without being asked.** When a session's work is wrapped up, it writes one entry for everything a user would notice, where the repo records changes: the changelog file, a changesets or towncrier fragment, or the commit subject a release tool reads. On a feature branch with an outdated changelog, it compares the file with the tags and fills in the releases it missed. It commits only when you asked for a commit or the repo's agent instructions allow it.
 
 `/plugin install changelog@allegedlyskilled`
 
