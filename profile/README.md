@@ -27,7 +27,7 @@
 
 ### [threads](https://github.com/allegedlyskilled/threads)
 
-**Keeps the main chat free.** Each piece of work goes to a background thread, so you can ask for the next thing while the last one runs. A `/threads` pane shows what is working, idle and resolved, and you can open a thread and steer it. The main chat can't edit files itself while it's on; `/threads off` turns that off.
+**Keeps the main chat free.** The main chat answers quick questions and small fixes itself, and hands longer or parallel work to background threads, so you can ask for the next thing while the last one runs. A `/threads` pane shows what is working, idle and resolved, and you can open a thread and steer it. A thread resolves itself once its report reaches the main chat. Two settings are off by default: Strict keeps all changes in threads, and Worktree per thread gives each thread a git worktree of its own.
 
 `/plugin install threads@allegedlyskilled`
 
