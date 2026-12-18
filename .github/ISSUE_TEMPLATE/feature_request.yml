@@ -1,0 +1,18 @@
+name: Feature request
+description: Something you want it to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: What gets in the way today, and how you work around it if you do.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like it to do?
+      description: For a pane or band, say what it would show and which keys it would use. For a skill, give a prompt and what Claude should do with it.
+    validations:
+      required: true

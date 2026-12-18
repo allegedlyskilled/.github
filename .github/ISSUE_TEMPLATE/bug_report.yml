@@ -1,0 +1,46 @@
+name: Bug report
+description: Something broke, or Claude did the wrong thing
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Take private paths, names and code out of prompts, logs and screenshots before you post.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected instead. Screenshots help for anything on screen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: The steps, keys or commands. For a skill, the prompt you gave and what Claude did.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: For a plugin, the version `claude plugin list` shows. For anything else, the release or commit you installed.
+    validations:
+      required: true
+  - type: input
+    id: claude-code-version
+    attributes:
+      label: Claude Code version
+      description: The output of `claude --version`. Leave it empty if Claude Code isn't involved.
+  - type: input
+    id: environment
+    attributes:
+      label: OS and terminal
+      description: Or the app or editor, if you don't run Claude Code in a terminal.
+      placeholder: macOS 26, Ghostty
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Error messages or output. If the plugin has a Local telemetry setting, turn it on, reproduce the bug and add the log file it names. Error messages in it can contain paths.
