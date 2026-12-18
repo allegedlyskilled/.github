@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://allegedlyskilled.dev">Website</a> ·
   <a href="https://github.com/allegedlyskilled/marketplace">Marketplace</a> ·
   <a href="https://github.com/allegedlyskilled/.github/blob/main/CONTRIBUTING.md">Contributing</a> ·
   GPL-3.0
@@ -51,7 +52,7 @@
 
 ### [research](https://github.com/allegedlyskilled/research)
 
-**A wiki of AI research anyone can add to.** The [wiki](https://github.com/allegedlyskilled/research/wiki) keeps topic pages and the reports behind them, and every report says which tool and model produced it and whether its sources were checked. Pages live in the repo and reach the wiki through pull requests. The skill turns research into a report page, checks its sources and opens the pull request, and a hook and a CI check catch broken pages before they merge.
+**A wiki of AI research anyone can add to.** The [wiki](https://github.com/allegedlyskilled/research/wiki) keeps topic pages and the reports behind them, and every report says which tool and model produced it and whether its sources were checked. Pages live in the repo and reach the wiki through pull requests. The skill turns research into a report page, checks its sources and opens the pull request, and a hook and a CI check catch broken pages before they merge. The plugin only works inside your own clone or fork of the repo.
 
 `/plugin install research@allegedlyskilled`
 
