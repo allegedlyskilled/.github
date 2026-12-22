@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="A cartoon hand in a suit sleeve with its fingers crossed, under an asterisk" width="240">
+  <img src="banner.png" alt="Allegedly Skilled, beside a cartoon hand in a suit sleeve with its fingers crossed under an asterisk" width="100%">
 </p>
 
 <h1 align="center">allegedlyskilled</h1>
